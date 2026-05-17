@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Registration Form</title>
+  <style>
+    *{margin:0;padding:0;box-sizing:border-box;}
+    body{
+      background:#032d58;
+      height:100vh;width:100vw;
+      display:grid;place-content:center;
+    }
+    div{
+      background-color:rgb(100,119,136);
+      padding:20px;border-radius:5px;
+    }
+    form{
+      display:flex;flex-direction:column;gap:15px;
+    }
+    form *{
+      border-radius:10px;border:none;
+      box-shadow:3px 2px 4px rgb(51,50,50);
+      padding:10px;
+    }
+    form *:hover{
+      background-color:rgb(41,60,62);
+      color:whitesmoke;
+    }
+    h3{text-align:center;margin-bottom:10px;}
+  </style>
+</head>
+<body>
+  <div>
+    <h3>Registration Form</h3>
+    <form action="https://script.google.com/macros/s/AKfycbzjzVjGNrh3OTFkXhuNUx69LaQTcM-omVVLOCAfgumfmvm_NJEAk31wSqBHla7zvUsT/exec" method="post">
+      <input type="text" name="name" placeholder="Name" required>
+      <input type="email" name="email" placeholder="Email" required>
+      <input type="tel" name="mobile_no" placeholder="Mobile No" required>
+
+      <select name="college" required>
+        <option value="" disabled selected>Select College</option>
+        <option value="lnd">LND College</option>
+        <option value="mc">MS College</option>
+        <option value="ls">LS College</option>
+        <option value="sns">SNS College</option>
+        <option value="mjk">MJK College</option>
+        <option value="rds">RDS College</option>
+        <option value="ln">LN Mishra College</option>
+      </select>
+
+      <select name="Courses" required>
+        <option value="" disabled selected>Select Course</option>
+        <option value="bca">BCA</option>
+        <option value="bba">BBA</option>
+      </select>
+      
+      <select name="Semester" required>
+        <option value="" disabled selected>Select Semester</option>
+        <option value="1st">1st</option>
+        <option value="2nd">2nd</option>
+        <option value="3rd">3rd</option>
+        <option value="4th">4th</option>
+        <option value="5th">5th</option>
+        <option value="6th">6th</option>
+      </select>
+
+      <textarea name="feedback" placeholder="Feedback"></textarea>
+      <button type="submit">Submit</button>
+    </form>
+  </div>
+</body>
+</html>
